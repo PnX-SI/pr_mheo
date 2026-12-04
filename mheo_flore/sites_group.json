@@ -9,6 +9,10 @@
     "nb_visits"
   ],
   "specific": {
+    "bassin_versant": {
+      "attribut_label": "Bassin versant",
+      "type_widget": "text"
+    },
     "nb_sites": {
       "attribut_label": "Nombre de points de suivi"
     },
