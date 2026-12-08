@@ -1,51 +1,231 @@
 {
   "display_properties": [
     "cd_nom",
-    "nb_individus_adultes",
-    "nb_larves",
-    "nb_pontes",
-    "nb_mâles",
-    "méthodes_observation"
+    "nb_individus_adultes_visu_eval",
+    "nb_individus_adultes_visu_precis",
+    "nb_individus_adultes_peche_eval",
+    "nb_individus_adultes_peche_precis",
+    "nb_larves_visu_eval",
+    "nb_larves_visu_precis",
+    "nb_larves_peche_eval",
+    "nb_larves_peche_precis",
+    "nb_pontes_visu_eval",
+    "nb_pontes_visu_precis",
+    "nb_pontes_peche_eval",
+    "nb_pontes_peche_precis",
+    "nb_mâles_eval",
+    "nb_mâles_precis"
   ],
   "display_list": [
     "cd_nom",
-    "nb_individus_adultes",
-    "méthodes_observation"
+    "nb_individus_adultes_visu_eval"
   ],
   "specific": {
-    "nb_individus_adultes": {
-      "attribut_label": "Nombre d'individus vivants adultes",
+    "nb_individus_adultes_visu_eval": {
+      "attribut_label": "Evaluation du nombre d'individus vivants adultes par détection visuelle",
+      "type_widget": "select",
+	  "values": [
+        {
+          "label": "Inférieur à 10",
+          "value": "1"
+        },
+        {
+          "label": "Entre 10 et 50",
+          "value": "2"
+        },
+        {
+          "label": "Entre 51 et 500",
+          "value": "3"
+        },
+        {
+          "label": "Supérieur à 500",
+          "value": "4"
+        }
+      ],
+      "code_sandre": "Par9422"
+    },
+	"nb_individus_adultes_visu_precis": {
+      "attribut_label": "Nombre précis d'individus vivants adultes par détection visuelle",
       "type_widget": "number",
       "code_sandre": "Par7790"
     },
-    "nb_larves": {
-      "attribut_label": "Nombre de larves de stade non précisé",
+	"nb_individus_adultes_peche_eval": {
+      "attribut_label": "Evaluation du nombre d'individus vivants adultes pêchés",
+      "type_widget": "select",
+	  "values": [
+        {
+          "label": "Inférieur à 10",
+          "value": "1"
+        },
+        {
+          "label": "Entre 10 et 50",
+          "value": "2"
+        },
+        {
+          "label": "Entre 51 et 500",
+          "value": "3"
+        },
+        {
+          "label": "Supérieur à 500",
+          "value": "4"
+        }
+      ],
+      "code_sandre": "Par9422"
+    },
+	"nb_individus_adultes_peche_precis": {
+      "attribut_label": "Nombre précis d'individus vivants adultes pêchés",
+      "type_widget": "number",
+      "code_sandre": "Par7790"
+    },
+    "nb_larves_visu_eval": {
+      "attribut_label": "Evaluation du nombre de larves de stade non précisé par détection visuelle",
+      "type_widget": "select",
+	  "values": [
+        {
+          "label": "Inférieur à 10",
+          "value": "1"
+        },
+        {
+          "label": "Entre 10 et 50",
+          "value": "2"
+        },
+        {
+          "label": "Entre 51 et 500",
+          "value": "3"
+        },
+        {
+          "label": "Supérieur à 500",
+          "value": "4"
+        }
+      ],
+      "code_sandre": "Par9423"
+    },
+    "nb_larves_visu_precis": {
+      "attribut_label": "Nombre précis de larves de stade non précisé par détection visuelle",
       "type_widget": "number",
       "code_sandre": "Par3139"
     },
-    "nb_pontes": {
-      "attribut_label": "Nombre de pontes",
+    "nb_larves_peche_eval": {
+      "attribut_label": "Evaluation du nombre de larves de stade non précisé pêchées",
+      "type_widget": "select",
+	  "values": [
+        {
+          "label": "Inférieur à 10",
+          "value": "1"
+        },
+        {
+          "label": "Entre 10 et 50",
+          "value": "2"
+        },
+        {
+          "label": "Entre 51 et 500",
+          "value": "3"
+        },
+        {
+          "label": "Supérieur à 500",
+          "value": "4"
+        }
+      ],
+      "code_sandre": "Par9423"
+    },
+    "nb_larves_peche_precis": {
+      "attribut_label": "Nombre précis de larves de stade non précisé pêchées",
+      "type_widget": "number",
+      "code_sandre": "Par3139"
+    },
+    "nb_pontes_visu_eval": {
+      "attribut_label": "Evaluation du nombre de pontes par détection visuelle",
+      "type_widget": "select",
+	  "values": [
+        {
+          "label": "Inférieur à 10",
+          "value": "1"
+        },
+        {
+          "label": "Entre 10 et 50",
+          "value": "2"
+        },
+        {
+          "label": "Entre 51 et 500",
+          "value": "3"
+        },
+        {
+          "label": "Supérieur à 500",
+          "value": "4"
+        }
+      ],
+      "code_sandre": "Par9424"
+    },
+	"nb_pontes_visu_precis": {
+      "attribut_label": "Nombre précis de pontes par détection visuelle",
       "type_widget": "number",
       "code_sandre": "Par8914"
     },
-    "nb_mâles": {
-      "attribut_label": "Nombre de mâles",
+	"nb_pontes_peche_eval": {
+      "attribut_label": "Evaluation du nombre de pontes pêchées",
+      "type_widget": "select",
+	  "values": [
+        {
+          "label": "Inférieur à 10",
+          "value": "1"
+        },
+        {
+          "label": "Entre 10 et 50",
+          "value": "2"
+        },
+        {
+          "label": "Entre 51 et 500",
+          "value": "3"
+        },
+        {
+          "label": "Supérieur à 500",
+          "value": "4"
+        }
+      ],
+      "code_sandre": "Par9424"
+    },
+	"nb_pontes_peche_precis": {
+      "attribut_label": "Nombre précis de pontes pêchées",
+      "type_widget": "number",
+      "code_sandre": "Par8914"
+    },
+    "nb_mâles_eval": {
+      "attribut_label": "Evaluation du nombre de mâles chanteurs par détection auditive",
+      "type_widget": "select",
+	  "values": [
+        {
+          "label": "Inférieur à 10",
+          "value": "1"
+        },
+        {
+          "label": "Entre 10 et 50",
+          "value": "2"
+        },
+        {
+          "label": "Entre 51 et 500",
+          "value": "3"
+        },
+        {
+          "label": "Supérieur à 500",
+          "value": "4"
+        }
+      ],
+      "code_sandre": "Par9425"
+    },
+    "nb_mâles_precis": {
+      "attribut_label": "Nombre précis de mâles chanteurs par détection auditive",
       "type_widget": "number",
       "code_sandre": "Par8915"
     },
-    "méthodes_observation": {
-      "attribut_label": "Méthodes d'observation",
-      "type_widget": "select",
-      "multiple": true,
-      "values": [
-        "Pêche",
-        "Détection visuelle",
-        "Détection chant"
-      ]
-    },
     "cd_nom": {
       "attribut_label": "Taxon",
+      "required": true,
       "code_sandre": "CdAppelTaxon"
+    },
+	"commentaire_obs": {
+      "attribut_label": "Commentaire sur l'observation",
+      "type_widget": "text",
+      "code_sandre": "ComOMH"
     },
     "comments": {
       "hidden": true

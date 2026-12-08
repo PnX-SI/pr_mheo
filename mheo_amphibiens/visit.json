@@ -13,6 +13,7 @@
     "diffusion_mesure",
     "superficie",
     "physionomie_formations_végétales",
+	"type_habitats_amphibiens",
     "code_masse_eau",
     "nom_masse_eau",
     "code_intervenant",
@@ -91,7 +92,7 @@
     "distance_parcourue": {
       "attribut_label": "Distance parcourue effective (en mètres)",
       "definition": "Si le plan d'eau est petit et que la distance parcourue est inférieure à la valeur du protocole",
-      "widget_type": "number"
+      "type_widget": "number"
     },
     "physionomie_formations_végétales": {
       "attribut_label": "Physionomie des formations végétales",
@@ -168,6 +169,145 @@
       ],
       "code_sandre": "Par8908"
     },
+    "type_habitats_amphibiens": {
+      "attribut_label": "Type d'habitats amphibiens",
+      "type_widget": "select",
+      "values": [
+        {
+          "label": "Petits bassins et écoulement permanents des sources",
+          "value": "1"
+        },
+        {
+          "label": "Sources de plaine",
+          "value": "01a"
+        },
+        {
+          "label": "Sources d'altitude",
+          "value": "01b"
+        },
+        {
+          "label": "Ruisselets/ruisseaux ouverts/fermés",
+          "value": "2"
+        },
+        {
+          "label": "Prairies humides",
+          "value": "3"
+        },
+        {
+          "label": "Cours principal des grands cours d'eau vifs",
+          "value": "04a"
+        },
+        {
+          "label": "Annexes perturbées avec flux entrant par l'amont",
+          "value": "04b"
+        },
+        {
+          "label": "Annexes perturbées avec flux rétrograde par l'aval",
+          "value": "04c"
+        },
+        {
+          "label": "Rivières à eaux vives/rivières d'altitude",
+          "value": "4"
+        },
+        {
+          "label": "Annexes peu perturbées avec flux rétrograde par l'aval",
+          "value": "04d"
+        },
+        {
+          "label": "Cours principal des grands cours d'eau calmes",
+          "value": "05a"
+        },
+        {
+          "label": "Annexes lentes ou stagnantes perturbées",
+          "value": "05b"
+        },
+        {
+          "label": "Annexes lentes ou stagnantes peu perturbées",
+          "value": "05c"
+        },
+        {
+          "label": "Rivières à eaux calmes",
+          "value": "5"
+        },
+        {
+          "label": "Canaux navigables/Fossés alimentés",
+          "value": "7"
+        },
+        {
+          "label": "Suintements",
+          "value": "8"
+        },
+        {
+          "label": "Milieux temporaires de plaine",
+          "value": "09a"
+        },
+        {
+          "label": "Milieux temporaires d'altitude",
+          "value": "09b"
+        },
+        {
+          "label": "Mares ouvertes pauvres en végétation aquatique",
+          "value": "10a"
+        },
+        {
+          "label": "Mares ouvertes avec présence de végétation aquatique",
+          "value": "10b"
+        },
+        {
+          "label": "Mares fermées",
+          "value": "11"
+        },
+        {
+          "label": "Milieux saumâtres",
+          "value": "12"
+        },
+        {
+          "label": "Milieux artificiels/Bassins lagunaires/Milieux aquatiques cultivé",
+          "value": "13"
+        },
+        {
+          "label": "Etangs 'naturels' ouverts (annexes comprises)",
+          "value": "14"
+        },
+        {
+          "label": "Etangs 'naturels' fermés  avec absence de queues tourbeuses et ceinture d'hélophyte haute",
+          "value": "15a"
+        },
+        {
+          "label": "Etangs 'naturels' fermés  avec absence de queues tourbeuses et ceinture d'hélophyte basse",
+          "value": "15b"
+        },
+        {
+          "label": "Etangs 'naturels' fermés  avec présence de queues tourbeuses",
+          "value": "15c"
+        },
+        {
+          "label": "Marais de plaine",
+          "value": "16"
+        },
+        {
+          "label": "Tourbières acides de plaine",
+          "value": "17"
+        },
+        {
+          "label": "Tourbières acides d'altitude avec présence de surfaces significatives d'eau libre",
+          "value": "18a"
+        },
+        {
+          "label": "Tourbières acides d'altitude avec gouilles seulement",
+          "value": "18b"
+        },
+        {
+          "label": "Milieux stagnants d'altitude",
+          "value": "19"
+        },
+        {
+          "label": "Lacs et grands réservoirs",
+          "value": "20"
+        }
+      ],
+      "code_sandre": "Par9421"
+    },
     "code_masse_eau": {
       "attribut_label": "Code national de la masse d'eau (max 250 caractères)",
       "definition": "Référentiel des masses d'eau disponible ici :\nhttps://id.eaufrance.fr/ddd/MDO/1.4",
@@ -191,9 +331,30 @@
     },
     "profondeur": {
       "attribut_label": "Profondeur en cm",
-      "type_widget": "number",
-      "min": 0,
-      "code_sandre": "Par7280"
+      "type_widget": "select",
+      "values": [
+        {
+          "label": "Inférieure à 0,5m",
+          "value": 13
+        },
+        {
+          "label": "Entre 0,5m et 1m",
+          "value": 14
+        },
+        {
+          "label": "Entre 1m et 1,5m",
+          "value": 15
+        },
+        {
+          "label": "Entre 1,5m et 2m",
+          "value": 16
+        },
+        {
+          "label": "Supérieure à 2m",
+          "value": 17
+        }
+      ],
+      "code_sandre": "Par8869"
     },
     "turbidité": {
       "attribut_label": "Turbidité",
@@ -219,10 +380,19 @@
       "code_sandre": "Par6498"
     },
     "coloration": {
-      "attribut_label": "Mesure de la coloration brun-jaunâtre de l'eau en mg de platine/L",
-      "type_widget": "number",
-      "min": 0,
-      "code_sandre": "Par1309"
+      "attribut_label": "Couleur de l'eau",
+      "type_widget": "select",
+	  "values": [
+        {
+          "label": "Habituelle",
+          "value": "1"
+        },
+        {
+          "label": "Inhabituelle",
+          "value": "2"
+        }
+      ],
+      "code_sandre": "Par9420"
     },
     "type_substrat": {
       "attribut_label": "Type de substrat",
@@ -342,6 +512,7 @@
     "origine_eau": {
       "attribut_label": "Origine de l'eau",
       "type_widget": "select",
+	  "multiple": true,
       "values": [
         {
           "label": "Ruissellement",
@@ -410,10 +581,6 @@
           "value": "0"
         },
         {
-          "label": "Très faible",
-          "value": "1"
-        },
-        {
           "label": "Faible",
           "value": "2"
         },
@@ -424,18 +591,6 @@
         {
           "label": "Importante",
           "value": "4"
-        },
-        {
-          "label": "Très importante",
-          "value": "5"
-        },
-        {
-          "label": "Indéterminable",
-          "value": "6"
-        },
-        {
-          "label": "Non renseignée",
-          "value": "7"
         }
       ],
       "code_sandre": "Par7003"
@@ -451,10 +606,6 @@
         {
           "label": "Absence",
           "value": "2"
-        },
-        {
-          "label": "Non renseigné",
-          "value": "3"
         }
       ],
       "code_sandre": "Par7554"

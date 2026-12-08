@@ -13,9 +13,12 @@
     "propriété_mesure",
     "diffusion_mesure",
     "durée_secondes",
+	"type_habitat_odonate",
     "température_degrés",
     "vent",
-    "nébulosité"
+    "nébulosité",
+	"distance_parcourue",
+	"rayon_obs"
   ],
   "display_list": [
     "id_base_site",
@@ -76,7 +79,214 @@
     "durée_secondes": {
       "attribut_label": "Durée en seconde",
       "type_widget": "number",
-      "code_sandre": "Par7789"
+      "code_sandre": "???"
+    },
+	"type_habitat_odonate": {
+      "attribut_label": "Type d'habitat odonatologique",
+      "type_widget": "select",
+      "values": [
+        {
+          "label": "Sources de plaine bien exposées",
+          "value": "1a"
+        },
+        {
+          "label": "Sources de plaine ombragées à semi-ombragées",
+          "value": "1b"
+        },
+        {
+          "label": "Sources d'altitude bien exposées",
+          "value": "1c"
+        },
+        {
+          "label": "Sources d'altitude ombragées à semi-ombragées",
+          "value": "1d"
+        },
+        {
+          "label": "Ruisselets/ruisseaux, secteur ouvert",
+          "value": "2a"
+        },
+        {
+          "label": "Ruisselets/ruisseaux, secteur fermé (sous-bois, taillis)",
+          "value": "2b"
+        },
+        {
+          "label": "Rivières à eaux vives, secteur ouvert",
+          "value": "3a"
+        },
+        {
+          "label": "Rivières à eaux vives, secteur ombragé (présence de ripisylve)",
+          "value": "3b"
+        },
+        {
+          "label": "Rivières à eaux calmes, secteur ouvert",
+          "value": "24a"
+        },
+        {
+          "label": "Rivières à eaux calmes, secteur ombragé (présence de ripisylve)",
+          "value": "24b"
+        },
+        {
+          "label": "Rivières et torrents d'altitude",
+          "value": "21"
+        },
+        {
+          "label": "Cours principal non arboré des grands cours d'eau vifs",
+          "value": "4a"
+        },
+        {
+          "label": "Cours principal arboré des grands cours d'eau vifs",
+          "value": "4b"
+        },
+        {
+          "label": "Annexes fluviales vives, non arborées, avec flux entrant par l'amont",
+          "value": "4c"
+        },
+        {
+          "label": "Annexes fluviales vives, arborées, avec flux entrant par l'amont",
+          "value": "4d"
+        },
+        {
+          "label": "Annexes fluviales vives non arborées, modérément perturbées avec flux rétrograde par l'aval",
+          "value": "4e"
+        },
+        {
+          "label": "Annexes fluviales vives arborées, modérément perturbées avec flux rétrograde par l'aval",
+          "value": "4f"
+        },
+        {
+          "label": "Annexes fluviales vives non arborées, peu perturbées avec flux rétrograde par l'aval",
+          "value": "4g"
+        },
+        {
+          "label": "Annexes fluviales vives arborées, peu perturbées avec flux rétrograde par l'aval",
+          "value": "4h"
+        },
+        {
+          "label": "Cours principal des grands cours d'eau calmes, portion non arborée",
+          "value": "5a"
+        },
+        {
+          "label": "Cours principal des grands cours d'eau calmes, portion arborée",
+          "value": "5b"
+        },
+        {
+          "label": "Annexes lentes ou stagnantes non arborées, relativement perturbées par les crues",
+          "value": "5c"
+        },
+        {
+          "label": "Annexes lentes ou stagnantes arborées, relativement perturbées par les crues",
+          "value": "5d"
+        },
+        {
+          "label": "Annexes stagnantes non arborées, peu perturbées par les crues",
+          "value": "5e"
+        },
+        {
+          "label": "Annexes stagnantes arborées, peu perturbées par les crues",
+          "value": "5f"
+        },
+        {
+          "label": "Canaux navigables",
+          "value": "6"
+        },
+        {
+          "label": "Canaux, douves, fossés alimentés",
+          "value": "7"
+        },
+        {
+          "label": "Canaux, douves, fossés non alimentés",
+          "value": "8"
+        },
+        {
+          "label": "Milieux temporaires de plaine",
+          "value": "9"
+        },
+        {
+          "label": "Mares permanentes ouvertes avec présence de végétation aquatique",
+          "value": "10a"
+        },
+        {
+          "label": "Mares permanentes ouvertes dénuées de végétation aquatique",
+          "value": "10b"
+        },
+        {
+          "label": "Mares permanentes fermées",
+          "value": "11"
+        },
+        {
+          "label": "Petits plans d'eau permanents d'altitude",
+          "value": "19"
+        },
+        {
+          "label": "Station d'épuration",
+          "value": "27a"
+        },
+        {
+          "label": "Bassin de lagunage ou de décantation route/ autoroute",
+          "value": "27b"
+        },
+        {
+          "label": "Bassin de décantation de carrière s. l.",
+          "value": "27c"
+        },
+        {
+          "label": "Autres milieux artificiels (eaux claires)",
+          "value": "13"
+        },
+        {
+          "label": "Milieux aquatiques 'cultivés'",
+          "value": "25"
+        },
+        {
+          "label": "Pl. eau >0,5ha plani/colli ombragé/arboré",
+          "value": "14a"
+        },
+        {
+          "label": "Pl. eau >0,5ha plani/colli hélophytes hauts",
+          "value": "14b"
+        },
+        {
+          "label": "Pl. eau >0,5ha plani/colli hélophytes bas",
+          "value": "14c"
+        },
+        {
+          "label": "Lacs et grands réservoirs",
+          "value": "20"
+        },
+        {
+          "label": "Lagunes/salines en activité",
+          "value": "12a"
+        },
+        {
+          "label": "Lagunes/salines abandonnées",
+          "value": "12b"
+        },
+        {
+          "label": "Pannes dunaires saumâtres",
+          "value": "12c"
+        },
+        {
+          "label": "Fossés et canaux en eau salée",
+          "value": "12d"
+        },
+        {
+          "label": "Milieux palustres dulcicoles",
+          "value": "16"
+        },
+        {
+          "label": "Tourbières acides de plaine",
+          "value": "17"
+        },
+        {
+          "label": "Tourbières acides d'altitude avec présence de surfaces significatives d'eau libre",
+          "value": "18a"
+        },
+        {
+          "label": "Tourbières acides d'altitude avec gouilles seulement",
+          "value": "18b"
+        }
+      ],
+      "code_sandre": "Par9428"
     },
     "température_degrés": {
       "attribut_label": "Température en °C",
@@ -133,6 +343,16 @@
         }
       ],
       "code_sandre": "Par8909"
+    },
+    "rayon_obs": {
+      "attribut_label": "Rayon d'observation",
+      "type_widget": "number",
+	  "min": 0
+    },
+    "distance_parcourue": {
+      "attribut_label": "Distance parcourue effective (en mètres)",
+      "definition": "Si le plan d'eau est petit et que la distance parcourue est inférieure à la valeur du protocole",
+      "type_widget": "number"
     },
     "comments": {
       "hidden": true

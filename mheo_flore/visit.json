@@ -10,8 +10,9 @@
     "nb_observations",
     "propriété_mesure",
     "diffusion_mesure",
-    "durée_secondes",
+    "durée_heures",
     "physionomie_formations_végétales",
+	"nb_especes",
     "section_html_strate_arborescente",
     "hauteur_strate_arborescente",
     "recouvrement_strate_arborescente",
@@ -83,8 +84,8 @@
       ],
       "code_sandre": "DiffOMH"
     },
-    "durée_secondes": {
-      "attribut_label": "Durée en seconde",
+    "durée_heures": {
+      "attribut_label": "Durée d’observation en heures",
       "type_widget": "number",
       "min": 0,
       "code_sandre": "Par7789"
@@ -163,6 +164,12 @@
         }
       ],
       "code_sandre": "Par8908"
+    },
+    "nb_especes": {
+      "attribut_label": "Nombre d'occurrence d'espèces",
+      "type_widget": "number",
+      "min": 0,
+      "code_sandre": "Par9426"
     },
     "section_html_strate_arborescente": {
       "type_widget": "html",

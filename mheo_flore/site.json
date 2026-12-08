@@ -20,7 +20,8 @@
     "précision_localisation_station_sinp",
     "inclinaison_sol",
     "orientation",
-    "superficie_mètres_carrés"
+    "superficie_mètres_carrés",
+	"altitude"
   ],
   "display_list": [
     "base_site_name",
@@ -68,12 +69,64 @@
     },
     "inclinaison_sol": {
       "attribut_label": "Inclinaison du sol",
-      "type_widget": "text",
+      "type_widget": "select",
+	  "values": [
+        {
+          "label": "plat",
+          "value": "1"
+        },
+        {
+          "label": "faible",
+          "value": "2"
+        },
+        {
+          "label": "moyenne",
+          "value": "3"
+        },
+        {
+          "label": "forte",
+          "value": "4"
+        }
+      ],
       "code_sandre": "Par8906"
     },
     "orientation": {
       "attribut_label": "Orientation géographique",
-      "type_widget": "text",
+      "type_widget": "select",
+	  "values": [
+        {
+          "label": "Nord",
+          "value": "1"
+        },
+        {
+          "label": "Nord-Ouest",
+          "value": "2"
+        },
+        {
+          "label": "Ouest",
+          "value": "3"
+        },
+        {
+          "label": "Sud-Ouest",
+          "value": "4"
+        },
+        {
+          "label": "Sud",
+          "value": "5"
+        },
+        {
+          "label": "Sud-Est",
+          "value": "6"
+        },
+        {
+          "label": "Nord-Est",
+          "value": "7"
+        },
+        {
+          "label": "Est",
+          "value": "8"
+        }
+      ],
       "code_sandre": "Par8907"
     },
     "superficie_mètres_carrés": {
@@ -81,6 +134,12 @@
       "type_widget": "number",
       "min": 0,
       "code_sandre": "Par7212"
+    },
+    "altitude": {
+      "attribut_label": "Altitude en m",
+      "type_widget": "number",
+      "min": 0,
+      "code_sandre": "???"
     },
     "base_site_code": {
       "required": false,

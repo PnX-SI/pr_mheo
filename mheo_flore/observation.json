@@ -4,13 +4,13 @@
     "cd_nom",
     "récolte",
     "strate_végétale",
-    "abondance_taxinomique"
+    "recouvrement_espece_vegetale"
   ],
   "display_list": [
     "cd_nom",
     "récolte",
     "strate_végétale",
-    "abondance_taxinomique"
+    "recouvrement_espece_vegetale"
   ],
   "specific": {
     "cd_nom": {
@@ -46,7 +46,7 @@
         },
         {
           "label": "Strate arbustive basse",
-          "value": "a2"
+          "value": "sa"
         },
         {
           "label": "Strate herbacée",
@@ -59,56 +59,36 @@
       ],
       "code_sandre": "Par8911"
     },
-    "abondance_taxinomique": {
-      "attribut_label": "Abondance taxinomique",
+    "recouvrement_espece_vegetale": {
+      "attribut_label": "Recouvrement de l'espèce végétale",
       "type_widget": "select",
       "values": [
         {
-          "label": "R (Rare)",
+          "label": "Très peu abondant",
+          "value": "+"
+        },
+        {
+          "label": "Inférieur à 5%",
           "value": "1"
         },
         {
-          "label": "P (Présent)",
+          "label": "Entre 5% et 25%",
           "value": "2"
         },
         {
-          "label": "C (Commun)",
+          "label": "Entre 25% et 50%",
           "value": "3"
         },
         {
-          "label": "AA (Très abondant)",
+          "label": "Entre 50% et 75%",
           "value": "4"
         },
         {
-          "label": "A (Abondant)",
+          "label": "Supérieur à 75%",
           "value": "5"
-        },
-        {
-          "label": "5 (Très très abondant)",
-          "value": "6"
-        },
-        {
-          "label": "4 (Très abondant)",
-          "value": "7"
-        },
-        {
-          "label": "3 (Abondant)",
-          "value": "8"
-        },
-        {
-          "label": "2 (Assez peu abondant)",
-          "value": "9"
-        },
-        {
-          "label": "1 (Peu abondant)",
-          "value": "10"
-        },
-        {
-          "label": "0 (Absent ou très peu abondant)",
-          "value": "11"
         }
       ],
-      "code_sandre": "Par7317"
+      "code_sandre": "Par9259"
     },
     "comments": {
       "hidden": true
